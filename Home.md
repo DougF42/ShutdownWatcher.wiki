@@ -6,9 +6,12 @@ This program runs on Raspbery pi, and does the following:
 * Upon startup, reads a GPIO pin and configures I/O for either UART or SPI bus.
 
 # Config File
+Leading/trailing spaces or tabs, and empty lines are ignored.
+IF the first non-space character is ';', the line is ignored.
 A Variety of paramters control the program as follows:
 * CONFIGUART=<string> (default /boot/config.uart.txt)
 * CONFIGMAIN=<string> (default /boot/config.txt)
+* CONFIGSPI=<string> (default /boot/config.spi.txt)
 * SHUTDOWN=<gpioPinNo> (default GPIO pin 18)
 * UARTPIN=<gpioPinNo>  (default GPIO pin TBD)
 * LEDPIN=<gpioPinNo>   (default GPIO pin TBD)
